@@ -1,0 +1,46 @@
+/* 1. Importar uma fonte moderna (Ex: Inter, do Google Fonts) */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap');
+
+/* 2. Definir as variáveis de cor para o Tema Padrão (Light) */
+:root {
+  --font-sans: 'Inter', sans-serif;
+  --primary-color: #3b82f6; /* Azul */
+  --primary-hover: #2563eb;
+  --text-color: #111827;
+  --text-color-light: #6b7280;
+  --bg-color: #f9fafb;     /* Fundo da página (cinza bem claro) */
+  --card-color: #ffffff;    /* Fundo dos cards (branco) */
+  --border-color: #e5e7eb;
+  --error-color: #ef4444;
+
+  --shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --radius: 8px;
+  --transition: all 0.2s ease-in-out;
+}
+
+/* 3. Definir as variáveis para o Tema Escuro (Dark Mode) */
+/* Quando o body tiver a classe "dark-mode", essas variáveis serão usadas */
+body.dark-mode {
+  --primary-color: #60a5fa; /* Azul mais claro */
+  --primary-hover: #93c5fd;
+  --text-color: #f9fafb;
+  --text-color-light: #9ca3af;
+  --bg-color: #111827;     /* Fundo da página (preto/azul) */
+  --card-color: #1f2937;    /* Fundo dos cards (cinza escuro) */
+  --border-color: #374151;
+  --error-color: #f87171;
+}
+
+/* 4. Estilos Globais do Body */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: var(--transition);
+}
